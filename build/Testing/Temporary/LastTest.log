@@ -1,0 +1,19 @@
+Start testing: Dec 02 17:11 IST
+----------------------------------------------------------
+1/1 Testing: order_book_tests
+1/1 Test: order_book_tests
+Command: "/media/aristo/Windows-SSD/Users/anish/Projects/matching-engine/build/order_book_tests"
+Directory: /media/aristo/Windows-SSD/Users/anish/Projects/matching-engine/build
+"order_book_tests" start time: Dec 02 17:11 IST
+Output:
+----------------------------------------------------------
+All matching engine tests passed
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"order_book_tests" end time: Dec 02 17:11 IST
+"order_book_tests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Dec 02 17:11 IST

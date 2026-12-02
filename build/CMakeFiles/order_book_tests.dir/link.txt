@@ -1,0 +1,1 @@
+/usr/bin/c++ -O3 -DNDEBUG CMakeFiles/order_book_tests.dir/tests/order_book_tests.cpp.o -o order_book_tests  libmatching_engine.a 
